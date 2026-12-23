@@ -28,3 +28,10 @@ Full-stack paying guest (PG) accommodation discovery and booking web application
 2. Start **Apache** and **MySQL** in XAMPP Control Panel.
 3. Open phpMyAdmin (`http://localhost/phpmyadmin/`), create the `pglife` database, and import `database/pglife.sql`.
 4. Visit `http://localhost/PGLife/`.
+## Screen-shots
+![Home Page](doc/screen-shots/home.png.png)
+![login Page](doc/screen-shots/login.png.png)
+![signup Page](doc/screen-shots/signup.png.png)
+![list Page](doc/screen-shots/pglist.png.png)
+![Dashboard](doc/screen-shots\dashboard1.png.png)
+![Dashboard](doc/screen-shots/dashboard2.png.png)
